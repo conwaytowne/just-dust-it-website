@@ -10,9 +10,7 @@ IF YOU HAVE GODADDY WEB HOSTING (cPanel) INSTEAD:
 cPanel > File Manager > public_html > Upload the zip > right-click > Extract. Move the files so index.html sits directly in public_html.
 
 FORMS:
-Until you connect a form service, the quote, walkthrough, newsletter and careers forms open the visitor's email app addressed to hello@justdustit.com.
-To get submissions straight to your inbox: create a free form at formspree.io, copy its URL (looks like https://formspree.io/f/xxxxxxx), and paste it between the quotes on this line in assets/site.js:
-    var JDI_FORM_ENDPOINT = '';
+All forms send submissions to hello@justdustit.com through FormSubmit (free). The very first submission sends a one-time "Activate form" email to hello@justdustit.com; click it once and every submission after that arrives in your inbox.
 
 DOMAIN:
 sitemap.xml and robots.txt assume https://www.justdustit.com. If your domain is different, find-and-replace it in those two files.
