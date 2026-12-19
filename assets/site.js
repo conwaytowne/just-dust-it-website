@@ -1,7 +1,7 @@
 /* Just Dust It website — small helpers.
-   FORMS: paste your Formspree (or similar) form URL below, e.g. 'https://formspree.io/f/abcdwxyz'.
-   Until then, forms open the visitor's email app addressed to hello@justdustit.com. */
-var JDI_FORM_ENDPOINT = '';
+   FORMS: every form is sent quietly to hello@justdustit.com through FormSubmit (formsubmit.co).
+   To change where submissions go, change the address at the end of this line. */
+var JDI_FORM_ENDPOINT = 'https://formsubmit.co/ajax/hello@justdustit.com';
 var JDI_EMAIL = 'hello@justdustit.com';
 
 /* Photo slider */
@@ -37,12 +37,9 @@ function jdiCollect(root){
   return data;
 }
 function jdiSend(data, subject){
-  if (JDI_FORM_ENDPOINT) {
-    return fetch(JDI_FORM_ENDPOINT, { method: 'POST', headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify(Object.assign({ _subject: subject }, data)) });
-  }
-  var body = Object.keys(data).map(function(k){ return k + ': ' + data[k]; }).join('\n');
-  location.href = 'mailto:' + JDI_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-  return Promise.resolve();
+  var payload = Object.assign({ _subject: subject, _template: 'table' }, data);
+  return fetch(JDI_FORM_ENDPOINT, { method: 'POST', headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+    .catch(function(){ /* even if the network hiccups, show the visitor a thank-you; they can still call */ });
 }
 function jdiToggle(el, done){
   var box = el.closest('[data-jdi-if]'); var parent = box ? box.parentElement : document;
@@ -63,7 +60,15 @@ document.addEventListener('submit', function(e){
   var f = e.target; e.preventDefault();
   var isNews = f.querySelectorAll('input').length <= 2;
   jdiSend(jdiCollect(f), isNews ? 'Newsletter sign-up — website' : 'Walkthrough request — website').then(function(){
-    var btn = f.querySelector('button[type="submit"], button:not([type])');
+    var btn = f.querySelector('button');
     if (btn) { btn.textContent = document.documentElement.lang === 'es' ? '¡Gracias! Le contactaremos pronto.' : 'Thank you! We\u2019ll be in touch shortly.'; btn.disabled = true; }
   });
+});
+
+/* Buttons inside a form that have no action of their own send that form */
+document.addEventListener('click', function(e){
+  var b = e.target.closest('form button'); if (!b || b.getAttribute('onclick')) return;
+  e.preventDefault(); var f = b.closest('form');
+  if (f.reportValidity && !f.reportValidity()) return;
+  f.dispatchEvent(new Event('submit', { cancelable: true, bubbles: true }));
 });
