@@ -26,6 +26,8 @@ details summary{cursor:pointer;list-style:none}
 details summary::-webkit-details-marker{display:none}
 details[open] .plus{transform:rotate(45deg)}
 input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #444444;border-radius:10px;background:#FFFFFF;color:#000000;width:100%;box-sizing:border-box}
+@media (max-width: 700px){.jdi-nl{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px!important;width:100%}.jdi-nl a{text-align:center}.jdi-nl a:last-child{grid-column:1/-1;padding:14px 20px!important}.jdi-hero{padding-top:36px!important;padding-bottom:56px!important}.jdi-ad{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+.jdi-ad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 </style>
 <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -35,7 +37,7 @@ input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px s
 <div style="background: #ECC766; color: #000000; font-size: 14px; font-weight: 500">
 <div style="max-width: 1200px; margin: 0 auto; padding: 9px 24px; display: flex; flex-wrap: wrap; gap: 6px 24px; justify-content: space-between">
 <span>Serving Miami-Dade · Broward · Palm Beach</span>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span>Call or text 24/7: <a href="tel:+13057247331" style="color: #000000; font-weight: 700">305-724-7331</a></span><div data-jdi-social-top role="group" aria-label="Social media" style="display: flex; gap: 6px; align-items: center"><a href="#" aria-label="Just Dust It on Facebook" target="_blank" rel="noopener" style="width: 32px; height: 32px; border-radius: 999px; background: #000000; color: #ECC766; display: inline-flex; align-items: center; justify-content: center; text-decoration: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.8c0-.5.3-.8.8-.8z"/></svg></a><a href="#" aria-label="Just Dust It on Instagram" target="_blank" rel="noopener" style="width: 32px; height: 32px; border-radius: 999px; background: #000000; color: #ECC766; display: inline-flex; align-items: center; justify-content: center; text-decoration: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="#" aria-label="Just Dust It on LinkedIn" target="_blank" rel="noopener" style="width: 32px; height: 32px; border-radius: 999px; background: #000000; color: #ECC766; display: inline-flex; align-items: center; justify-content: center; text-decoration: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="9" width="4" height="12"/><circle cx="5" cy="5" r="2.2"/><path d="M10 9h3.8v1.7c.6-1 1.9-2 3.9-2 3.3 0 4.3 2.1 4.3 5.2V21h-4v-6.3c0-1.5-.3-2.8-1.9-2.8-1.7 0-2.1 1.2-2.1 2.7V21h-4z"/></svg></a></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span>Call or text 24/7: <a href="tel:+13057247331" style="color: #000000; font-weight: 700">305-724-7331</a></span><div data-jdi-social-top role="group" aria-label="Social media" style="display: flex; gap: 6px; align-items: center"><a href="#" aria-label="Just Dust It on Facebook" target="_blank" rel="noopener" style="width: 32px; height: 32px; border-radius: 999px; background: #000000; color: #ECC766; display: inline-flex; align-items: center; justify-content: center; text-decoration: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.8c0-.5.3-.8.8-.8z"/></svg></a><a href="https://www.instagram.com/just.dust.it/" aria-label="Just Dust It on Instagram" target="_blank" rel="noopener" style="width: 32px; height: 32px; border-radius: 999px; background: #000000; color: #ECC766; display: inline-flex; align-items: center; justify-content: center; text-decoration: none"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></div>
 <div role="group" aria-label="Language" style="display: flex; gap: 4px"><button type="button" onclick="location.href='index.html'" aria-pressed="true" style="min-height: 28px; padding: 2px 10px; border-radius: 999px; border: 1px solid #000000; font: inherit; font-weight: 700; font-size: 13px; cursor: pointer; background: #000000; color: #ECC766">EN</button><button type="button" onclick="location.href='es/index.html'" aria-pressed="false" style="min-height: 28px; padding: 2px 10px; border-radius: 999px; border: 1px solid #000000; font: inherit; font-weight: 700; font-size: 13px; cursor: pointer; background: transparent; color: #000000">ES</button></div></div>
 </div>
 </div>
@@ -45,7 +47,7 @@ input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px s
 <a href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #FFFFFF">
 <img src="assets/logo-wordmark.png" alt="Just Dust It" style="height: 61px; width: auto; display: block">
 </a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-size: 15px; font-weight: 500">
+<div class="jdi-nl" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; font-size: 15px; font-weight: 500">
 <a href="#services" style="color: #FFFFFF; text-decoration: none">Services</a>
 <a href="#industries" style="color: #FFFFFF; text-decoration: none">Industries</a>
 <a href="#why" style="color: #FFFFFF; text-decoration: none">Why us</a>
@@ -58,7 +60,7 @@ input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px s
 </header>
 
 <section>
-<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px; align-items: center">
+<div class="jdi-hero" style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 48px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 24px">
 <span style="align-self: flex-start; border: 1px solid #ECC766; color: #ECC766; font-weight: 600; font-size: 14px; padding: 6px 14px; border-radius: 999px">White-glove commercial cleaning · South Florida</span>
 <h1 style="margin: 0; font-size: clamp(40px, 5vw, 62px); line-height: 1.05; letter-spacing: -1.5px">Commercial cleaning &amp; janitorial services in South Florida</h1>
@@ -279,21 +281,23 @@ input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px s
 </a>
 
 </div>
-<div style="border-top: 1px solid #262626; padding-top: 28px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
-<span style="font-weight: 600; margin-right: 4px">Specialty add-ons:</span>
+<div style="border-top: 1px solid #262626; padding-top: 28px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-weight: 600; font-size: 18px">Specialty add-ons:</span>
+<div class="jdi-ad">
 
-<span style="border: 1px solid #444444; border-radius: 999px; padding: 8px 14px; font-size: 15px; color: #EEEEEE">Green cleaning</span>
+<span style="border: 1px solid #444444; border-radius: 12px; padding: 14px 12px; font-size: 15px; color: #EEEEEE; display: flex; align-items: center; justify-content: center; text-align: center; min-height: 52px">Green cleaning</span>
 
-<span style="border: 1px solid #444444; border-radius: 999px; padding: 8px 14px; font-size: 15px; color: #EEEEEE">Carpet extraction</span>
+<span style="border: 1px solid #444444; border-radius: 12px; padding: 14px 12px; font-size: 15px; color: #EEEEEE; display: flex; align-items: center; justify-content: center; text-align: center; min-height: 52px">Carpet extraction</span>
 
-<span style="border: 1px solid #444444; border-radius: 999px; padding: 8px 14px; font-size: 15px; color: #EEEEEE">Concrete floor care</span>
+<span style="border: 1px solid #444444; border-radius: 12px; padding: 14px 12px; font-size: 15px; color: #EEEEEE; display: flex; align-items: center; justify-content: center; text-align: center; min-height: 52px">Concrete floor care</span>
 
-<span style="border: 1px solid #444444; border-radius: 999px; padding: 8px 14px; font-size: 15px; color: #EEEEEE">Ceiling tile cleaning</span>
+<span style="border: 1px solid #444444; border-radius: 12px; padding: 14px 12px; font-size: 15px; color: #EEEEEE; display: flex; align-items: center; justify-content: center; text-align: center; min-height: 52px">Ceiling tile cleaning</span>
 
-<span style="border: 1px solid #444444; border-radius: 999px; padding: 8px 14px; font-size: 15px; color: #EEEEEE">Parking lot sweeping</span>
+<span style="border: 1px solid #444444; border-radius: 12px; padding: 14px 12px; font-size: 15px; color: #EEEEEE; display: flex; align-items: center; justify-content: center; text-align: center; min-height: 52px">Parking lot sweeping</span>
 
-<span style="border: 1px solid #444444; border-radius: 999px; padding: 8px 14px; font-size: 15px; color: #EEEEEE">Upholstery cleaning</span>
+<span style="border: 1px solid #444444; border-radius: 12px; padding: 14px 12px; font-size: 15px; color: #EEEEEE; display: flex; align-items: center; justify-content: center; text-align: center; min-height: 52px">Upholstery cleaning</span>
 
+</div>
 </div>
 </div>
 </section>
@@ -702,7 +706,7 @@ input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px s
 <div style="display: flex; flex-direction: column; gap: 8px"><span style="color: #FFFFFF; font-weight: 600">Contact</span><a href="tel:+13057247331" style="color: #CCCCCC">305-724-7331</a><a href="mailto:hello@justdustit.com" style="color: #CCCCCC">hello@justdustit.com</a><span>Looking for work? <a href="careers.html">Join the team</a></span></div>
 </div>
 <div style="max-width: 1200px; margin: 40px auto 0; padding-top: 24px; border-top: 1px solid #222222; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 14px"><span>© 2026 Just Dust It. All rights reserved.</span><span><a href="#" style="color: #CCCCCC">Privacy policy</a> · <a href="#" style="color: #CCCCCC">Terms</a></span></div>
-<div data-jdi-social style="max-width: 1200px; margin: 24px auto 0; display: flex; gap: 12px; justify-content: center"><a href="#" aria-label="Just Dust It on Facebook" target="_blank" rel="noopener" style="width: 40px; height: 40px; border-radius: 999px; border: 1px solid #ECC766; color: #ECC766; display: inline-flex; align-items: center; justify-content: center; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.8c0-.5.3-.8.8-.8z"/></svg></a><a href="#" aria-label="Just Dust It on Instagram" target="_blank" rel="noopener" style="width: 40px; height: 40px; border-radius: 999px; border: 1px solid #ECC766; color: #ECC766; display: inline-flex; align-items: center; justify-content: center; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="#" aria-label="Just Dust It on LinkedIn" target="_blank" rel="noopener" style="width: 40px; height: 40px; border-radius: 999px; border: 1px solid #ECC766; color: #ECC766; display: inline-flex; align-items: center; justify-content: center; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="9" width="4" height="12"/><circle cx="5" cy="5" r="2.2"/><path d="M10 9h3.8v1.7c.6-1 1.9-2 3.9-2 3.3 0 4.3 2.1 4.3 5.2V21h-4v-6.3c0-1.5-.3-2.8-1.9-2.8-1.7 0-2.1 1.2-2.1 2.7V21h-4z"/></svg></a></div>
+<div data-jdi-social style="max-width: 1200px; margin: 24px auto 0; display: flex; gap: 12px; justify-content: center"><a href="#" aria-label="Just Dust It on Facebook" target="_blank" rel="noopener" style="width: 40px; height: 40px; border-radius: 999px; border: 1px solid #ECC766; color: #ECC766; display: inline-flex; align-items: center; justify-content: center; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9h3l.5-4h-3.5V8.8c0-.5.3-.8.8-.8z"/></svg></a><a href="https://www.instagram.com/just.dust.it/" aria-label="Just Dust It on Instagram" target="_blank" rel="noopener" style="width: 40px; height: 40px; border-radius: 999px; border: 1px solid #ECC766; color: #ECC766; display: inline-flex; align-items: center; justify-content: center; text-decoration: none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></div>
 </footer>
 </div>
 <script src="assets/site.js"></script>
